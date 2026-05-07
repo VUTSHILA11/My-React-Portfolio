@@ -1,0 +1,252 @@
+.home {
+  background-color: #eef2ff;
+  width: 93.35%;
+  height: 500px;
+  padding-top: 90px;
+  padding-left: 100px;
+  padding-bottom: 60px;
+  font-size: 35px;
+}
+
+.homeInfo {
+  display: flex;
+  gap: 270px;
+  margin-top: 50px;
+}
+
+.Info {
+  width: 700px;
+  background-color: #eef2ff;
+}
+
+.owner{
+  font-size: 60px;
+  background-color: #eef2ff;
+}
+
+/* ============================== PIC + ORBITS ============================== */
+
+/* MAIN CONTAINER */
+.Pic {
+  width: 500px;
+  height: 500px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  background: transparent;
+}
+
+/* CENTER PROFILE IMAGE */
+.img {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+  position: absolute;
+  z-index: 5;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ALL ORBIT RINGS */
+.orbit1,
+.orbit2,
+.orbit3,
+.orbit4,
+.orbit5,
+.orbit6 {
+  position: absolute;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: spin linear infinite;
+  background: transparent;
+}
+
+/* RING SIZES */
+.orbit1 {
+  width: 290px;
+  height: 290px;
+  animation-duration: 18s;
+}
+
+.orbit2 {
+  width: 290px;
+  height: 290px;
+  animation-duration: 18s;
+}
+
+.orbit3 {
+  width: 290px;
+  height: 290px;
+  animation-duration: 18s;
+}
+
+.orbit4 {
+  width: 380px;
+  height: 380px;
+  animation-duration: 24s;
+}
+
+.orbit5 {
+  width: 380px;
+  height: 380px;
+  animation-duration: 24s;
+}
+
+.orbit6 {
+  width: 380px;
+  height: 380px;
+  animation-duration: 24s;
+}
+
+/* ALTERNATE DIRECTION */
+.orbit1,
+.orbit3,
+.orbit5 {
+  animation-direction: normal;
+}
+
+.orbit2,
+.orbit4,
+.orbit6 {
+  animation-direction: reverse;
+}
+
+/* ICON WRAPPER */
+.icon-wrapper {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  background: transparent;
+  margin: -30px;
+}
+
+/* INNER RING POSITIONS */
+.pos1 {
+  transform: rotate(0deg) translateY(-145px);
+}
+
+.pos2 {
+  transform: rotate(120deg) translateY(-145px);
+}
+
+.pos3 {
+  transform: rotate(240deg) translateY(-145px);
+}
+
+/* OUTER RING POSITIONS */
+.pos4 {
+  transform: rotate(60deg) translateY(-190px);
+}
+
+.pos5 {
+  transform: rotate(180deg) translateY(-190px);
+}
+
+.pos6 {
+  transform: rotate(300deg) translateY(-190px);
+}
+
+/* ICON STYLE */
+.icon {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+  border-radius: 10%;
+  padding: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0);
+  transition: transform 0.3s ease;
+  background: transparent;
+}
+
+/* HOVER */
+.icon:hover {
+  transform: scale(1.15);
+}
+
+/* ROTATION */
+@keyframes spin {
+  from {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+
+/* ============================== SOCIALS ============================== */
+
+.socials {
+  display: flex;
+  align-items: center;
+  padding-left: 10px;
+  width: 200px;
+  background-color: #eef2ff;
+}
+
+.socials a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.socials img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+.socials a:hover {
+  transform: translateY(-5px);
+}
+
+/* ============================== BUTTONS ============================== */
+
+.buttons {
+  display: flex;
+  margin-top: 70px;
+  background-color: #eef2ff;
+}
+
+.buttonHome {
+  color: white;
+  height: 50px;
+  width: 200px;
+  margin: 10px;
+  border: none;
+  border-radius: 15px;
+}
+
+.buttons a {
+  text-decoration: none; /* remove link underline */
+}
+
+.buttonHome {
+  display: inline-block;
+
+  width: 200px;
+  height: 50px;
+
+  background-color: #6b6b5c;
+  color: white;
+
+  border: none;
+  border-radius: 15px;
+
+  font-size: 16px;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}

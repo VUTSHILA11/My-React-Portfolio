@@ -1,0 +1,58 @@
+.aboutSection {
+  background-color: #eef2ff;
+}
+
+.aboutHeader {
+  width: 80%;
+  text-align: center;
+  padding-left: 150px;
+  padding-top: 40px;
+  font-size: 30px;
+  background-color: #eef2ff;
+}
+
+.S2nd{
+  width: 390px;
+  height: 460px;
+  margin: 5px;
+  border-radius: 15px;
+}
+.about{
+  display:flex;
+  gap: 180px;
+  margin-left: 70px;
+  padding: 15px;
+  background-color: #eef2ff;
+  width: 80%;
+  align-self: center;
+  justify-self: center;
+  border-radius: 15px;
+}
+
+.aboutData{
+    margin: 2px;
+    width: 60%;
+    font-size: larger;
+  background-color: #eef2ff;
+}
+
+.title{
+    width: 550px;
+  background-color: #eef2ff;
+}
+
+.lists{
+    width: 82.4%;
+    list-style: circle;
+    margin-top: -95px;
+  background-color: #eef2ff;
+}
+
+.lists li{
+  font-size: larger;
+}
+
+h3{
+  font-size: 30px;
+  margin-bottom: 20px;
+}

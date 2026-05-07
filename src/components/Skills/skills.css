@@ -1,0 +1,167 @@
+.skills {
+  background-color: #eef2ff;
+}
+
+.skillsContainer {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;              /* center container horizontally */
+    text-align: center;          /* center text */
+    display: flex;
+    flex-direction: column;
+    align-items: center;         /* center children horizontally */
+  background-color: #eef2ff;
+}
+
+.panel{
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    height: 100%;
+  background-color: #eef2ff;
+}
+
+.panel h3{
+    margin: 50px;
+}
+.MSContainer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;  /* centers items inside grid */
+    align-items: center;
+    gap: 50px;
+  background-color: #eef2ff;
+}
+
+.skill{
+    width: 400px;
+    height: 70px;
+    align-content: center;
+    border-radius: 10px;
+    background-color: #73766C;
+}
+
+.skill:hover {
+  transform: translateY(-5px) scale(1.05);
+  background: #73766C;
+  color: white;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+.PLContainer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-items: center;  /* centers items inside grid */
+    align-items: center;
+    gap: 70px;
+    align-self: start;
+  background-color: #eef2ff;
+}
+
+.FContainer {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-items: center;  /* centers items inside grid */
+    align-items: center;
+    gap: 70px;
+  background-color: #eef2ff;
+}
+
+.BDContainer {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-items: center;  /* centers items inside grid */
+    align-items: center;
+    gap: 70px;
+  background-color: #eef2ff;
+}
+
+.ToolsContainer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;  /* centers items inside grid */
+    align-items: center;
+    gap: 50px;
+  background-color: #eef2ff;
+}
+
+.tool{
+    width: 400px;
+    height: 70px;
+    background-color: #73766C;
+    align-content: center;
+    border-radius: 10px;
+}
+
+.tool:hover {
+  transform: translateY(-5px) scale(1.05);
+  background: #73766C;
+  color: white;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+.cards{
+    background-color: #efefef;
+    width: 200px;
+    height: 220px;
+    padding-top: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;      /* center horizontally */
+    justify-content: center;  /* center vertically (if height exists) */
+    position: relative; 
+    transform-origin: top center;
+    transition: transform 0.3s ease;
+
+    /*Shadow*/
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    border-radius: 6px;
+}
+
+.cards:hover {
+    animation: swing 2.0s ease-in-out;
+}
+
+.item:hover .cards {
+    animation: swing 2.0s ease-in-out;
+}
+
+@keyframes swing {
+    0% {transform: rotate(0deg);}
+    15% {transform: rotate(8deg);}
+    30% {transform: rotate(-8deg);}
+    45% {transform: rotate(6deg);}
+    60% {transform: rotate(-6deg);}
+    75% {transform: rotate(3deg);}
+    90% {transform: rotate(-3deg);}
+    100% {transform: rotate(0deg);}
+}
+
+.nail{
+  background-color: #73766C;
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+    top: 15px; 
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%);
+    z-index: 4;
+}
+
+.cards img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.gridPanel{
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+  background-color: #eef2ff;
+}
+
+.item {
+  background-color: #eef2ff;
+}

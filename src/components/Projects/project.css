@@ -1,0 +1,73 @@
+.projects {
+    align-items: center;
+    justify-items: center;
+    gap: 80px;
+    margin-top: -20px;
+    margin-bottom: 55px;
+    background-color: #eef2ff;
+}
+
+.projectHeader {
+  background-color: #eef2ff;
+}
+
+.flow {
+    display: flex;
+    flex-direction: row;
+    gap: 80px;
+    width: 95%;
+    margin: 20px;
+    align-items: center;
+    justify-items: center;
+  background-color: #eef2ff;
+}
+
+.projects > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px; /* controls spacing between flow and button */
+  background-color: #eef2ff;
+}
+
+.imageWrapper img {
+    width: 530px;
+    height: 330px;
+    border: 5px solid #73766C;
+}
+
+.project-Details{
+    width: 650px;
+  background-color: #eef2ff;
+}
+
+.viewButton{
+    align-items: center;
+    justify-items: center;
+  background-color: #eef2ff;
+}
+
+.ViewWeb {
+    width: 150px;
+    height: 45px;
+    border: none;
+    border-radius: 20px;
+    background-color: #6b6b5c;
+}
+
+.ViewWeb a {
+    width: 150px;
+    height: 45px;
+    text-decoration: none;
+}
+
+.ViewProjects {
+    width: 200px;
+    height: 50px;
+    color: black;
+    border: none;
+    border-radius: 20px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    background-color: #6b6b5c;
+}
