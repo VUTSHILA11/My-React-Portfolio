@@ -4,7 +4,7 @@ import Github from './images/GitHub.png';
 import Linkedin from './images/LinkedIn.png';
 import Insta from './images/Insta.png';
 import Pic from './images/Winner2.jpeg';
-import FullPic from './images/Ndhuma6.jpeg';
+import FullPic from './images/Winner.jpeg';
 import ReAct from './images/React.png';
 import Node from './images/Nodejs.png';
 import HtmL from './images/Html.png';
