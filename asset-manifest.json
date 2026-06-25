@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/My-React-Portfolio/static/css/main.747d5e0a.css",
+    "main.js": "/My-React-Portfolio/static/js/main.89aad49f.js",
+    "static/media/BCCourseFinder.png": "/My-React-Portfolio/static/media/BCCourseFinder.e3a090509ee990f67bb6.png",
+    "static/media/Ndhuma6.jpeg": "/My-React-Portfolio/static/media/Ndhuma6.d81c42d9af95603567e0.jpeg",
+    "static/media/IS.jpeg": "/My-React-Portfolio/static/media/IS.5e5efb01d6cfdff4c53b.jpeg",
+    "static/media/Winner2.jpeg": "/My-React-Portfolio/static/media/Winner2.141c9cb122881f683494.jpeg",
+    "static/media/Zaba Vutshila Wayne CV.pdf": "/My-React-Portfolio/static/media/Zaba Vutshila Wayne CV.fc71f16cba13b38825dc.pdf",
+    "static/media/GadgetCatalog.jpeg": "/My-React-Portfolio/static/media/GadgetCatalog.165f3e4ffd6fb750f1a0.jpeg",
+    "static/media/Nodejs.png": "/My-React-Portfolio/static/media/Nodejs.7c9a06311e80d381d768.png",
+    "index.html": "/My-React-Portfolio/index.html",
+    "main.747d5e0a.css.map": "/My-React-Portfolio/static/css/main.747d5e0a.css.map",
+    "main.89aad49f.js.map": "/My-React-Portfolio/static/js/main.89aad49f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.747d5e0a.css",
+    "static/js/main.89aad49f.js"
+  ]
+}
