@@ -1,5 +1,5 @@
 .home {
-  background-color: #eef2ff;
+  background: linear-gradient(to top, #D9D9D9, #9E9E9E, #9E9E9E);
   width: 93.35%;
   height: 500px;
   padding-top: 90px;
@@ -9,19 +9,26 @@
 }
 
 .homeInfo {
-  display: flex;
-  gap: 270px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
   margin-top: 50px;
 }
 
 .Info {
-  width: 700px;
-  background-color: #eef2ff;
+  width: 570px;
+  background-color: #9E9E9E;
+  margin-left: 60px;
+  padding: 20px;
+  padding-left: 40px;
+  border-radius: 8px;
+  border: solid rgba(255, 255, 255, 0), rgb(12, 12, 12) 1px;
+  box-shadow: 0 20px 20px rgba(0, 0, 0, 0.5);
 }
 
-.owner{
+.owner {
   font-size: 60px;
-  background-color: #eef2ff;
+  background-color: #9E9E9E;
 }
 
 /* ============================== PIC + ORBITS ============================== */
@@ -35,6 +42,7 @@
   align-items: center;
   justify-content: center;
   margin: auto;
+  margin-right: 120px;
   background: transparent;
 }
 
@@ -46,7 +54,7 @@
   object-fit: cover;
   position: absolute;
   z-index: 5;
-  box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.7);
 }
 
 /* ALL ORBIT RINGS */
@@ -163,11 +171,6 @@
   background: transparent;
 }
 
-/* HOVER */
-.icon:hover {
-  transform: scale(1.15);
-}
-
 /* ROTATION */
 @keyframes spin {
   from {
@@ -187,7 +190,7 @@
   align-items: center;
   padding-left: 10px;
   width: 200px;
-  background-color: #eef2ff;
+  background-color: #9E9E9E;
 }
 
 .socials a {
@@ -215,20 +218,50 @@
 .buttons {
   display: flex;
   margin-top: 70px;
-  background-color: #eef2ff;
+  background-color: #9E9E9E;
+  gap: 15px;
 }
 
-.buttonHome {
+#contact:hover {
   color: white;
-  height: 50px;
-  width: 200px;
-  margin: 10px;
-  border: none;
-  border-radius: 15px;
 }
+
+#contact {
+  background-color: #D9D9D9;
+  color: black;
+}
+
+
+/* ============================== Water Filling Effect ============================== */
+#contact {
+  position: relative;
+  overflow: hidden;
+  padding: 12px 24px;
+  z-index: 1;
+  transition: color 2.99s ease;
+}
+
+#contact::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 0%;
+  background-color: #53a6dd;
+  z-index: -1;
+  transition: height 2.99s ease;
+}
+
+#contact:hover::before {
+  height: 100%;
+}
+
+/*============================================================================================*/
 
 .buttons a {
-  text-decoration: none; /* remove link underline */
+  text-decoration: none;
+  /* remove link underline */
 }
 
 .buttonHome {
@@ -237,7 +270,6 @@
   width: 200px;
   height: 50px;
 
-  background-color: #6b6b5c;
   color: white;
 
   border: none;
@@ -249,4 +281,128 @@
   cursor: pointer;
 
   transition: all 0.3s ease;
+}
+
+#hire {
+  background-color: #D9D9D9;
+  color: white;
+}
+
+#hire:hover {
+  color: black;
+}
+
+/* ============================== Water Unfilling Effect ============================== */
+#hire {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  padding: 12px 24px;
+  z-index: 1;
+  transition: color 2.99s ease;
+}
+
+#hire::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #53a6dd;
+  z-index: -1;
+  transition: height 2.99s ease;
+}
+
+#hire:hover::before {
+  height: 0%;
+}
+
+/*============================================================================================*/
+
+@media (max-width: 900px) {
+  .home {
+    width: 100%;
+    padding: 60px 20px 40px;
+    height: auto;
+  }
+
+  .homeInfo {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-top: 30px;
+  }
+
+  .Info {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+
+  .Pic {
+    width: 100%;
+    max-width: 360px;
+    height: auto;
+  }
+
+  .img {
+    width: 180px;
+    height: 180px;
+  }
+
+  .orbit1,
+  .orbit2,
+  .orbit3 {
+    width: 240px;
+    height: 240px;
+  }
+
+  .orbit4,
+  .orbit5,
+  .orbit6 {
+    width: 320px;
+    height: 320px;
+  }
+
+  .socials {
+    width: 100%;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .buttons {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 600px) {
+  .owner {
+    font-size: 42px;
+  }
+
+  .buttonHome {
+    width: 100%;
+    max-width: 260px;
+  }
+}
+
+
+.image-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.95);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.fullscreen-image {
+    max-width: 90vw;
+    max-height: 90vh;
+    object-fit: contain;
+    border-radius: 12px;
 }

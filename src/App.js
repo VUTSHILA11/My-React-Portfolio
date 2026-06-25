@@ -11,33 +11,32 @@ function App() {
   return (
     <div>
       <Header/>
-      <section id="home">
+      <section id="Home">
         <Home />
       </section>
 
-      <section id="about">
+      <section id="About">
         <About/>
       </section>
 
-      <section id="resume">
+      <section id="Resume">
         <Resume/>
       </section>
 
-      <section id="skills">
+      <section id="Skills">
         <Skills/>
       </section>
 
-      <section id="projects">
+      <section id="Projects">
         <Projects/>
       </section>
 
-      <section id="contact">
+      <section id="Contact">
         <Contact/>
       </section>
       
     </div>
   )
-  
 }
 
 export default App;

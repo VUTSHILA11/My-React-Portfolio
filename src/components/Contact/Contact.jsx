@@ -39,7 +39,7 @@ function Contact() {
         <div className="contact">
             <section className="details">
             <h1>Get in touch with me</h1>
-            <p>If you have any question. Feel Free to reach out to
+            <p>If you have any questions. Feel Free to reach out to
 
                 Email:
             </p>

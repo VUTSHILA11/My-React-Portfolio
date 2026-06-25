@@ -34,11 +34,19 @@ body{
     justify-items: center;
     display: flex;
     flex-direction: row;
-    gap: 34%;
+    gap: 40%;
     height: 45px;
     padding: 20px;
     background-color: rgba(115, 118, 108, 0.0);
     color: black;
+}
+
+.navBar h1{
+  color:#53a6dd
+}
+
+h1:hover{
+  color:black
 }
 
 ul h2{
@@ -51,14 +59,133 @@ ul h2{
 .navBar ul li a {
   text-decoration: none;
   font-weight: 500;
-  color: black; 
+  color: #53a6dd; 
   transition: color 0.2s;
 }
 
 .navBar ul li a:hover {
-  color: #737373;
+  color: black;
 }
 
+/*===================DROP DOWN====================*/
+.navBar ul h2 li{
+  position: relative;
+}
+
+.navBar .dropdown-menu {
+  display: none;
+  grid-column: 1 / -1 ;
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  min-width: 140px;
+  padding: 10px 0;
+  margin-top: 5px;
+  border-radius: 5px;
+  z-index: 2000;
+  background-color: rgba(108, 109, 107, 0.807);
+
+  backdrop-filter: blur(200px);
+  -webkit-backdrop-filter: blur(200px); 
+}
+
+.navBar .dropdown-menu::before{
+  content: "";
+  position: absolute;
+  top:-15px;
+  left: 0;
+  width: 100%;
+  height: 15px;
+}
+
+.navBar .dropdown-menu li {
+  display: block;
+  width: 100%;
+}
+
+.navBar .dropdown-menu li a {
+  display: block;
+  padding: 10px;
+  padding-left:20px;
+  font-size: 23px;
+  font-weight: 500;
+  color: #53a6dd;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.dropdown-menu{
+  background-color: rgba(238, 242, 255, 0.35);
+}
+
+.navBar .dropdown-menu li a:hover {
+  color: black; /* Matches your navbar hover color */
+}
+
+.navBar .dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+/*===================SKILLS DROP DOWN======================*/
+
+.navBar .side-dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 100%;
+  align-content: center;
+  justify-content: center;
+  min-width: 200px;
+  padding: 10px 0;
+  margin-left: 5px;
+  border-radius: 5px;
+  z-index: 3000;
+
+  background-color: rgba(108, 109, 107, 0.807);
+  backdrop-filter: blur(200px);
+  -webkit-backdrop-filter: blur(200px);
+
+  list-style: none;
+}
+
+.navBar .side-dropdown-menu::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -10px;
+  width: 10px;
+  height: 100%;
+}
+
+.navBar .side-dropdown-menu li {
+  display: block;
+  width: 100%;
+  padding: 10px 20px;
+  color: #53a6dd;
+  font-size: 20px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.navBar .side-dropdown-menu li:hover {
+  color: black;
+}
+
+.navBar .dropdown-menu li:hover > .side-dropdown-menu {
+  display: block;
+}
+
+.side-arrow {
+  display: inline-block;
+  margin-left: 8px;
+  font-size: 25px;
+  transition: transform 0.3s ease;
+}
+
+.navBar .dropdown-menu li:hover > a .side-arrow {
+  transform: rotate(180deg);
+}
 
 /*===================Page Shower====================*/
 .navBar ul {
@@ -76,4 +203,18 @@ ul h2{
 .navBar ul li a.active {
   color: #00bfff;
   border-bottom: 2px solid #00bfff;
+}
+
+
+
+/* 1. Set the arrow's starting position (pointing down) */
+.navBar .dropdown .arrow {
+  display: inline-block; /* Required for the rotation animation to work */
+  margin-left: 6px;      /* Gives a tiny bit of space between 'About' and the arrow */
+  transition: transform 0.1s ease; /* Makes the flipping motion look smooth */
+}
+
+/* 2. Rotate the arrow 180 degrees when hovering over the parent 'About' item */
+.navBar .dropdown:hover .arrow {
+  transform: rotate(180deg);
 }

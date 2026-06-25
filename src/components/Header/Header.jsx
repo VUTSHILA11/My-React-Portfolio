@@ -27,22 +27,33 @@ function Header() {
   }, []);
   return (
     <div>
-      <div className="header ${isVisible ? 'nav-visible' : 'nav-hidden'}">
+      <div className="header">
         <div className="navBar">
           <h1>Vutshila Wayne Zaba</h1>
           <ul>
             <h2>
-              <li><a href="#home">Home</a></li>
-              <li><a href="#about">About</a></li>
-              <li><a href="#resume">Resume</a></li>
-              <li><a href="#skills">Skills</a></li>
-              <li><a href="#projects">Projects</a></li>
-              <li><a href="#contact">Contact</a></li>
+              <li><a href="#Home">Home</a></li>
+              <li className="dropdown">
+                <a href="#About">About <span className="arrow">&#9662;</span></a>
+                <ul class="dropdown-menu">
+                  <li><a href="#Resume">Resume</a></li>
+                  <li><a href="#Skills">Skills <span className="side-arrow">&#9656;</span></a>
+                    <ul className="side-dropdown-menu">
+                      <li><a href="#Major"> Major Skills</a></li>
+                      <li><a href="#PL">Programming Languages</a></li>
+                      <li><a href="#Frontend">Frontend Technologies</a></li>
+                      <li><a href="#BackData">Backend and Database</a></li>
+                      <li><a href="#Tools">Tools</a></li>
+                    </ul>
+                  </li>
+                  <li><a href="#Projects">Projects</a></li>
+                </ul>
+              </li>
+              <li><a href="#Contact">Contact</a></li>
             </h2>
           </ul>
         </div>
       </div>
-      
     </div>
   )
 }

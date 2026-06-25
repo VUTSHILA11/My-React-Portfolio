@@ -1,9 +1,10 @@
 .contact{
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    padding: 60px;
-    margin-top: -55px;
-    background-color: #D9D9D9;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 60px;
+  padding-top: 40px;
+  margin-top: -98px;
+  background: linear-gradient(to bottom, #D9D9D9, #9E9E9E ,#9E9E9E, #9E9E9E);
 }
 
 .details {
@@ -14,8 +15,9 @@
     width: 670px;
     height: 620px;
     padding: 30px;
-    background-color: #efefef;
+    background-color: #D9D9D9;
     border-radius: 30px;
+  box-shadow: 0 -10px 20px rgba(0,0,0,0.5);
 }
 
 .fullName {
@@ -45,7 +47,7 @@ h4 {
 }
 
 .nameDetails {
-    background-color: #efefef;
+    background-color: #D9D9D9;
 }
 
 .email {
@@ -75,7 +77,7 @@ h4 {
     margin-left: 215px;
     align-content: center;
     justify-content: center;
-    background-color: #73766C;
+    background-color: #9c9b9b;
     text-align: center;
 }
 
@@ -98,6 +100,7 @@ h4 {
     display: flex;
     gap: 15px;
     padding-left: 20px;
+    background: #9E9E9E;
 }
 
 .socialsContact :hover {

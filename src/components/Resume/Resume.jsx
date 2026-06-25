@@ -10,8 +10,8 @@ function Resume() {
 
   return (
     <div className="resume">
-      <div className="title">
-        <h1>My Resume My Experience</h1>
+      <div className="title1">
+        <h1>My Resume</h1>
       </div>
 
       <div className="resume-grid">
